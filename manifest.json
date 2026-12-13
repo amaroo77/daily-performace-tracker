@@ -1,0 +1,9 @@
+{
+  "name": "Daily Performance Tracker",
+  "short_name": "Daily Tracker",
+  "description": "Offline-first daily performance and habit tracker with custom scoring and GitHub-style heatmap.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#16a34a"
+}
